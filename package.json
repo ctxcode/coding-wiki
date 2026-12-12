@@ -6,10 +6,11 @@
   "description": "17 门编程语言与开发主题的渐进式中文教程",
   "scripts": {
     "docs:dev": "node scripts/gen-sidebar.mjs && vitepress dev 综合教程",
-    "docs:build": "node scripts/gen-sidebar.mjs && vitepress build 综合教程",
+    "docs:build": "node scripts/gen-sidebar.mjs && cross-env NODE_OPTIONS=--max-old-space-size=6144 vitepress build 综合教程",
     "docs:preview": "vitepress preview 综合教程"
   },
   "devDependencies": {
+    "cross-env": "^10.1.0",
     "vitepress": "^1.6.3"
   }
 }
