@@ -1,5 +1,14 @@
-# 只跟踪教程与仓库说明，忽略抓取原始资料与临时文件
+# 只跟踪教程与站点配置，忽略抓取原始资料与临时文件
 /*
 !/.gitignore
 !/README.md
+!/package.json
+!/package-lock.json
+!/scripts/
 !/综合教程/
+
+# 构建产物与依赖
+node_modules/
+综合教程/.vitepress/dist/
+综合教程/.vitepress/cache/
+综合教程/.vitepress/sidebar.mjs
