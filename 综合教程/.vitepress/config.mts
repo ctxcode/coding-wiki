@@ -12,14 +12,6 @@ export default defineConfig({
     lineNumbers: true,
     image: { lazyLoading: true },
   },
-  vue: {
-    template: {
-      compilerOptions: {
-        // 教程大量出现 {{ }}（模板字符串、Blade），改用不易冲突的插值定界符
-        delimiters: ["<%", "%>"],
-      },
-    },
-  },
   themeConfig: {
     outline: { level: [2, 3], label: "本页目录" },
     nav: [
