@@ -46,7 +46,10 @@ const chaptersOf = (courseDir, course) => {
 
 const courses = fs
   .readdirSync(docs, { withFileTypes: true })
-  .filter((d) => d.isDirectory() && d.name !== ".vitepress")
+  .filter(
+    (d) =>
+      d.isDirectory() && d.name !== ".vitepress" && d.name !== "public"
+  )
   .map((d) => d.name)
   .sort();
 

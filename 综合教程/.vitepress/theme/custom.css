@@ -110,3 +110,57 @@
 .VPDoc .content-container {
   max-width: 780px;
 }
+
+/* 正文排版 */
+.vp-doc h1 {
+  font-size: 30px;
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+
+.vp-doc h2 {
+  margin-top: 40px;
+  padding-top: 20px;
+  font-size: 22px;
+  letter-spacing: -0.01em;
+}
+
+.vp-doc h3 {
+  margin-top: 28px;
+  font-size: 17px;
+}
+
+.vp-doc p,
+.vp-doc li {
+  line-height: 1.85;
+}
+
+.vp-doc a {
+  text-underline-offset: 3px;
+}
+
+/* 顶部的「章 · 目录」引用行弱化，避免和元信息条重复 */
+.vp-doc blockquote {
+  border-left: 3px solid var(--vp-c-brand-1);
+  background: var(--vp-c-bg-soft);
+  border-radius: 0 8px 8px 0;
+  padding: 10px 16px;
+}
+
+.vp-doc blockquote > p {
+  font-size: 13px;
+  color: var(--vp-c-text-2);
+  margin: 0;
+}
+
+/* 表格 */
+.vp-doc table {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* 代码块 */
+.vp-doc div[class*="language-"] {
+  border-radius: 10px;
+}
+
