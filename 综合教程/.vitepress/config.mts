@@ -5,6 +5,7 @@ export default defineConfig({
   lang: "zh-CN",
   title: "Coding Wiki",
   description: "17 门编程语言与开发主题的渐进式中文教程，238 章、3438 个小节",
+  head: [["link", { rel: "icon", type: "image/svg+xml", href: "/logo.svg" }]],
   srcExclude: ["**/README.md"],
   cleanUrls: false,
   metaChunk: true,
@@ -13,6 +14,7 @@ export default defineConfig({
     image: { lazyLoading: true },
   },
   themeConfig: {
+    logo: "/logo.svg",
     outline: { level: [2, 3], label: "本页目录" },
     nav: [
       { text: "首页", link: "/" },
